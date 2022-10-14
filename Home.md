@@ -1,0 +1,1 @@
+Archive: https://web.archive.org/web/20201206010309/https://github.com/loewenfels/dep-graph-releaser/wiki
